@@ -1,0 +1,45 @@
+{
+  "time_slots": [
+    "Mon 09:00", "Mon 11:00", "Mon 14:00",
+    "Tue 09:00", "Tue 11:00", "Tue 14:00",
+    "Wed 09:00", "Wed 11:00", "Wed 14:00"
+  ],
+  "rooms": [
+    {"id": "R-101", "capacity": 50},
+    {"id": "R-102", "capacity": 60},
+    {"id": "R-201", "capacity": 90},
+    {"id": "R-202", "capacity": 120},
+    {"id": "LAB-1", "capacity": 40},
+    {"id": "AUD-1", "capacity": 250},
+    {"id": "AUD-2", "capacity": 300},
+    {"id": "SEMINAR-1", "capacity": 25}
+  ],
+  "classes": [
+    {"id": "CS101", "students": 180, "professor": "P-001"},
+    {"id": "MATH101", "students": 160, "professor": "P-002"},
+    {"id": "ENG101", "students": 55, "professor": "P-003"},
+    {"id": "HIST101", "students": 30, "professor": "P-004"},
+    {"id": "PHY101", "students": 140, "professor": "P-005"},
+    {"id": "CS201", "students": 120, "professor": "P-001"},
+    {"id": "MATH202", "students": 110, "professor": "P-006"},
+    {"id": "AI301", "students": 80, "professor": "P-007"},
+    {"id": "DB201", "students": 95, "professor": "P-008"},
+    {"id": "NET201", "students": 70, "professor": "P-009"},
+    {"id": "BUS101", "students": 220, "professor": "P-010"},
+    {"id": "ECON101", "students": 200, "professor": "P-011"},
+    {"id": "LAW101", "students": 85, "professor": "P-012"},
+    {"id": "STAT101", "students": 150, "professor": "P-006"},
+    {"id": "UX201", "students": 35, "professor": "P-013"},
+    {"id": "ROBO301", "students": 45, "professor": "P-014"},
+    {"id": "SEC301", "students": 65, "professor": "P-015"},
+    {"id": "ML401", "students": 75, "professor": "P-007"}
+  ],
+  "student_groups": {
+    "Y1-CS": ["CS101", "MATH101", "ENG101", "PHY101"],
+    "Y2-CS": ["CS201", "DB201", "NET201", "MATH202", "SEC301"],
+    "Y3-CS-AI": ["AI301", "ML401", "ROBO301", "SEC301"],
+    "Y1-BUS": ["BUS101", "ECON101", "LAW101", "STAT101"],
+    "ELECTIVE-DESIGN": ["UX201", "ENG101", "HIST101"],
+    "ELECTIVE-DATA": ["STAT101", "AI301", "DB201", "ML401"]
+  }
+}
